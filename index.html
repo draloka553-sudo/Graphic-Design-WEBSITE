@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Rider | Premium Graphic Design</title>
+    <meta name="description" content="Explore top-tier graphic design services from The Rider. Branding, Logo Design, Digital Art tailored for your business success.">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        rider: {
+                            neon: '#00f0ff',
+                            dark: '#0a0a0a',
+                            pink: '#ff0055',
+                            purple: '#7000ff'
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        display: ['Outfit', 'sans-serif'],
+                    },
+                    animation: {
+                        'gradient-xy': 'gradient-xy 15s ease infinite',
+                        'float': 'float 6s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        'gradient-xy': {
+                            '0%, 100%': {
+                                'background-size': '400% 400%',
+                                'background-position': 'left center'
+                            },
+                            '50%': {
+                                'background-size': '200% 200%',
+                                'background-position': 'right center'
+                            }
+                        },
+                        'float': {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-20px)' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Outfit:wght@700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            background-color: #050505;
+            color: #e5e5e5;
+            font-family: 'Inter', sans-serif;
+        }
+        h1, h2, h3, h4, .font-display {
+            font-family: 'Outfit', sans-serif;
+        }
+        .hero-bg {
+            background: radial-gradient(circle at center, rgba(112, 0, 255, 0.15) 0%, rgba(5, 5, 5, 0) 70%);
+        }
+        .glass-card {
+            background: rgba(255, 255, 255, 0.03);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+        }
+        .text-glow {
+            text-shadow: 0 0 20px rgba(0, 240, 255, 0.5);
+        }
+    </style>
+</head>
+<body class="antialiased overflow-x-hidden">
+
+    <!-- Navigation -->
+    <nav class="fixed w-full z-50 transition-all duration-300 glass-card navbar">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <div class="flex-shrink-0 flex items-center">
+                    <a href="index.html" class="text-3xl font-display font-bold text-white tracking-tighter hover:text-rider-neon transition-colors">
+                        The <span class="text-rider-neon">Rider</span>
+                    </a>
+                </div>
+                <div class="hidden md:flex space-x-8 items-center">
+                    <a href="index.html" class="text-gray-300 hover:text-rider-neon px-3 py-2 rounded-md text-sm font-medium transition-colors border-b-2 border-transparent hover:border-rider-neon">Home</a>
+                    <a href="about.html" class="text-gray-300 hover:text-rider-neon px-3 py-2 rounded-md text-sm font-medium transition-colors">About</a>
+                    <a href="services.html" class="text-gray-300 hover:text-rider-neon px-3 py-2 rounded-md text-sm font-medium transition-colors">Services</a>
+                    <a href="portfolio.html" class="text-gray-300 hover:text-rider-neon px-3 py-2 rounded-md text-sm font-medium transition-colors">Portfolio</a>
+                    <a href="contact.html" class="bg-rider-neon text-black hover:bg-white hover:shadow-[0_0_20px_rgba(0,240,255,0.6)] px-5 py-2.5 rounded-full text-sm font-bold transition-all duration-300 transform hover:scale-105">Let's Talk</a>
+                </div>
+                <!-- Mobile menu button -->
+                <div class="md:hidden flex items-center">
+                    <button id="mobile-menu-btn" class="text-gray-300 hover:text-white focus:outline-none">
+                        <svg class="h-8 w-8" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden glass-card absolute w-full top-20 left-0 border-t border-gray-800">
+            <div class="px-4 pt-2 pb-6 space-y-2">
+                <a href="index.html" class="block px-3 py-3 rounded-md text-base font-medium text-white bg-white/5 border-l-4 border-rider-neon">Home</a>
+                <a href="about.html" class="block px-3 py-3 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-colors">About</a>
+                <a href="services.html" class="block px-3 py-3 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-colors">Services</a>
+                <a href="portfolio.html" class="block px-3 py-3 rounded-md text-base font-medium text-gray-300 hover:text-white hover:bg-white/5 transition-colors">Portfolio</a>
+                <a href="contact.html" class="block px-3 py-3 mt-4 text-center rounded-full text-base font-bold text-black bg-rider-neon hover:bg-white transition-colors">Contact Us</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="relative min-h-screen flex items-center justify-center overflow-hidden hero-bg pt-20">
+        <!-- Abstract Background Shapes -->
+        <div class="absolute top-0 left-0 w-full h-full overflow-hidden z-0">
+            <div class="absolute top-1/4 left-1/4 w-[500px] h-[500px] bg-rider-purple rounded-full mix-blend-screen filter blur-[120px] opacity-20 animate-pulse"></div>
+            <div class="absolute bottom-1/4 right-1/4 w-[400px] h-[400px] bg-rider-pink rounded-full mix-blend-screen filter blur-[100px] opacity-20 animate-pulse" style="animation-delay: 2s;"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] border border-white/5 rounded-full animate-[spin_60s_linear_infinite]"></div>
+            <div class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 w-[600px] h-[600px] border border-white/5 rounded-full animate-[spin_40s_linear_infinite_reverse]"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-rider-neon uppercase tracking-[0.2em] font-bold text-sm mb-4 animate-[fadeIn_1s_ease-out]">Welcome to The Rider</h2>
+            <h1 class="text-5xl md:text-7xl lg:text-9xl font-black text-transparent bg-clip-text bg-gradient-to-r from-white via-gray-200 to-gray-500 mb-6 leading-tight animate-[fadeIn_1s_ease-out_0.3s_both]">
+                DESIGN THAT <br> <span class="text-rider-neon text-glow">RIDES</span> THE FUTURE
+            </h1>
+            <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-400 font-light tracking-wide animate-[fadeIn_1s_ease-out_0.6s_both]">
+                We craft visual identities that break boundaries. From logos to complete brand systems, we elevate your business to the next level.
+            </p>
+            <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4 animate-[fadeIn_1s_ease-out_0.9s_both]">
+                <a href="portfolio.html" class="px-8 py-4 bg-white text-black font-bold rounded-full hover:bg-rider-neon hover:shadow-[0_0_30px_rgba(0,240,255,0.4)] transition-all duration-300 transform hover:-translate-y-1">
+                    View Our Work
+                </a>
+                <a href="#services" class="px-8 py-4 border border-white/20 text-white font-bold rounded-full hover:bg-white/10 hover:border-white transition-all duration-300">
+                    Our Services
+                </a>
+            </div>
+        </div>
+        
+        <!-- Scroll Indicator -->
+        <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
+            <svg class="w-6 h-6 text-gray-500" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"></path></svg>
+        </div>
+    </header>
+
+    <!-- Marquee Text Strip -->
+    <div class="bg-rider-neon py-3 overflow-hidden whitespace-nowrap relative border-y border-white/10">
+        <div class="animate-[marquee_20s_linear_infinite] inline-block font-display font-black text-black text-xl uppercase tracking-widest">
+            Identity • Branding • Web Design • UI/UX • Motion Graphics • Print Media • Social Media • &nbsp;
+            Identity • Branding • Web Design • UI/UX • Motion Graphics • Print Media • Social Media • &nbsp;
+        </div>
+    </div>
+    <style>
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+    </style>
+
+    <!-- Services Highlight -->
+    <section id="services" class="py-24 bg-black relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center mb-16">
+                <span class="text-rider-pink font-bold tracking-widest uppercase text-sm">What We Do</span>
+                <h2 class="mt-2 text-4xl md:text-5xl font-display font-bold text-white">Creative Solutions</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Service 1 -->
+                <div class="glass-card p-8 rounded-2xl group hover:bg-white/5 transition-all duration-300 border-l-4 border-transparent hover:border-rider-neon">
+                    <div class="w-14 h-14 bg-rider-neon/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-rider-neon" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zm0 0h12a2 2 0 002-2v-4a2 2 0 00-2-2h-2.343M11 7.343l1.657-1.657a2 2 0 012.828 0l2.829 2.829a2 2 0 010 2.828l-8.486 8.485M7 17h.01"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Brand Identity</h3>
+                    <p class="text-gray-400 leading-relaxed">Logos, color palettes, and typography that define your business and stick in customers' minds.</p>
+                </div>
+
+                <!-- Service 2 -->
+                <div class="glass-card p-8 rounded-2xl group hover:bg-white/5 transition-all duration-300 border-l-4 border-transparent hover:border-rider-pink">
+                    <div class="w-14 h-14 bg-rider-pink/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-rider-pink" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Web & UI Design</h3>
+                    <p class="text-gray-400 leading-relaxed">Stunning, user-friendly interfaces for websites and applications designed to convert.</p>
+                </div>
+
+                <!-- Service 3 -->
+                <div class="glass-card p-8 rounded-2xl group hover:bg-white/5 transition-all duration-300 border-l-4 border-transparent hover:border-rider-purple">
+                    <div class="w-14 h-14 bg-rider-purple/10 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform duration-300">
+                        <svg class="w-8 h-8 text-rider-purple" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5.882V19.24a1.76 1.76 0 01-3.417.592l-2.147-6.15M18 13a3 3 0 100-6M5.436 13.683A4.001 4.001 0 017 6h1.832c4.1 0 7.625-1.234 9.168-3v14c-1.543-1.766-5.067-3-9.168-3H7a3.988 3.988 0 01-1.564-.317z"></path></svg>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Marketing Graphics</h3>
+                    <p class="text-gray-400 leading-relaxed">Eye-catching visuals for social media, print ads, and marketing campaigns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Work Snippet -->
+    <section class="py-24 bg-zinc-900 relative overflow-hidden">
+         <!-- Abstract bg element -->
+         <div class="absolute right-0 top-0 w-1/3 h-full bg-gradient-to-l from-rider-dark to-transparent opacity-50 z-10"></div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-20">
+            <div class="flex flex-col md:flex-row justify-between items-end mb-12">
+                <div>
+                    <span class="text-rider-neon font-bold tracking-widest uppercase text-sm">Portfolio</span>
+                    <h2 class="mt-2 text-4xl md:text-5xl font-display font-bold text-white">Recent Works</h2>
+                </div>
+                <a href="portfolio.html" class="hidden md:inline-flex items-center text-white font-bold hover:text-rider-neon transition-colors mt-4 md:mt-0">
+                    View Full Gallery <svg class="w-5 h-5 ml-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"></path></svg>
+                </a>
+            </div>
+
+            <!-- Grid Layout -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- Item 1 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-gray-800 cursor-pointer">
+                    <!-- Placeholder visual since img gen failed -->
+                    <div class="absolute inset-0 bg-gradient-to-br from-purple-600 to-blue-600 transform group-hover:scale-110 transition-transform duration-700"></div> 
+                    <div class="absolute inset-0 flex items-center justify-center opacity-30">
+                        <span class="text-6xl font-black text-white mix-blend-overlay">DESIGN 01</span>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-black to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-y-4 group-hover:translate-y-0">
+                        <h4 class="text-white font-bold text-xl">Neon Brand Identity</h4>
+                        <p class="text-gray-300 text-sm">Branding / Logo</p>
+                    </div>
+                </div>
+                <!-- Item 2 -->
+                <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-gray-800 cursor-pointer">
+                    <div class="absolute inset-0 bg-gradient-to-br from-pink-500 to-orange-400 transform group-hover:scale-110 transition-transform duration-700"></div>
+                     <div class="absolute inset-0 flex items-center justify-center opacity-30">
+                        <span class="text-6xl font-black text-white mix-blend-overlay">DESIGN 02</span>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-black to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-y-4 group-hover:translate-y-0">
+                        <h4 class="text-white font-bold text-xl">Future Tech UI</h4>
+                        <p class="text-gray-300 text-sm">UI/UX Design</p>
+                    </div>
+                </div>
+                 <!-- Item 3 -->
+                 <div class="group relative aspect-[4/3] rounded-2xl overflow-hidden bg-gray-800 cursor-pointer md:hidden lg:block">
+                    <div class="absolute inset-0 bg-gradient-to-br from-emerald-500 to-teal-800 transform group-hover:scale-110 transition-transform duration-700"></div>
+                     <div class="absolute inset-0 flex items-center justify-center opacity-30">
+                        <span class="text-6xl font-black text-white mix-blend-overlay">DESIGN 03</span>
+                    </div>
+                    <div class="absolute inset-x-0 bottom-0 p-6 bg-gradient-to-t from-black to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 translate-y-4 group-hover:translate-y-0">
+                        <h4 class="text-white font-bold text-xl">Eco Campaign</h4>
+                        <p class="text-gray-300 text-sm">Poster Design</p>
+                    </div>
+                </div>
+            </div>
+            
+             <a href="portfolio.html" class="md:hidden inline-flex w-full justify-center items-center px-6 py-4 mt-8 bg-zinc-800 text-white font-bold rounded-xl hover:bg-rider-neon hover:text-black transition-colors">
+                View All Projects
+            </a>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="py-24 relative overflow-hidden">
+        <div class="absolute inset-0 bg-rider-neon/5"></div>
+        <div class="max-w-4xl mx-auto px-4 text-center relative z-10">
+            <h2 class="text-4xl md:text-6xl font-display font-black text-white mb-6">Ready to Ride?</h2>
+            <p class="text-xl text-gray-400 mb-10 max-w-2xl mx-auto">Let's transform your vision into a visual masterpiece. Start your journey with The Rider today.</p>
+            <a href="contact.html" class="inline-block px-10 py-5 bg-white text-black font-black text-lg rounded-full shadow-[0_0_40px_rgba(255,255,255,0.3)] hover:scale-105 hover:bg-rider-neon hover:shadow-[0_0_50px_rgba(0,240,255,0.6)] transition-all duration-300">
+                Start A Project
+            </a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-white/10 pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-12">
+                <div class="col-span-1 md:col-span-1">
+                     <a href="index.html" class="text-2xl font-display font-bold text-white tracking-tighter block mb-4">
+                        The <span class="text-rider-neon">Rider</span>
+                    </a>
+                    <p class="text-gray-500 text-sm leading-relaxed">
+                        A premium graphic design studio dedicated to pushing creative boundaries and delivering excellence.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Explore</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="about.html" class="hover:text-rider-neon transition-colors">About Us</a></li>
+                        <li><a href="services.html" class="hover:text-rider-neon transition-colors">Services</a></li>
+                        <li><a href="portfolio.html" class="hover:text-rider-neon transition-colors">Portfolio</a></li>
+                        <li><a href="contact.html" class="hover:text-rider-neon transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Social</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li><a href="#" class="hover:text-rider-neon transition-colors">Instagram</a></li>
+                        <li><a href="#" class="hover:text-rider-neon transition-colors">Dribbble</a></li>
+                        <li><a href="#" class="hover:text-rider-neon transition-colors">Behance</a></li>
+                        <li><a href="#" class="hover:text-rider-neon transition-colors">LinkedIn</a></li>
+                    </ul>
+                </div>
+                 <div>
+                    <h4 class="text-white font-bold mb-4 uppercase text-sm tracking-wider">Contact</h4>
+                    <ul class="space-y-2 text-sm text-gray-400">
+                        <li>colombo, Sri Lanka</li>
+                        <li>hello@therider.design</li>
+                        <li>+94 77 123 4567</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-white/5 pt-8 flex flex-col md:flex-row justify-between items-center">
+                <p class="text-gray-600 text-sm">© 2024 The Rider Design. All rights reserved.</p>
+                <p class="text-gray-600 text-sm mt-2 md:mt-0">Designed with passion.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
